@@ -1,0 +1,19 @@
+# --- Entornos Virtuales ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Variables de Entorno ---
+.env
+
+# --- Configuración de Editores ---
+.vscode/
+.idea/
+
+
